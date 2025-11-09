@@ -1,0 +1,64 @@
+{
+  "diseases": [
+    {
+      "name": "Common Cold",
+      "symptoms": ["runny nose", "sore throat", "cough", "sneezing", "congestion", "mild fever", "fatigue"],
+      "advice": "Rest and drink plenty of fluids. Use over-the-counter decongestants if needed. Gargle with warm salt water for sore throat.",
+      "severity": "low"
+    },
+    {
+      "name": "Flu",
+      "symptoms": ["fever", "body ache", "cough", "fatigue", "chills", "headache", "muscle pain", "sweating"],
+      "advice": "Take rest and hydrate. Consult a doctor if fever persists above 101°F (38.3°C). Consider antiviral medications within 48 hours of symptoms.",
+      "severity": "medium"
+    },
+    {
+      "name": "Migraine",
+      "symptoms": ["headache", "nausea", "sensitivity to light", "sensitivity to sound", "visual aura", "dizziness", "vomiting"],
+      "advice": "Stay in a dark, quiet room and rest. Apply cold or hot compresses. Avoid triggers like bright lights and loud sounds. Consider prescribed medications if frequent.",
+      "severity": "medium"
+    },
+    {
+      "name": "COVID-19",
+      "symptoms": ["fever", "dry cough", "shortness of breath", "loss of taste", "loss of smell", "fatigue", "body aches", "sore throat"],
+      "advice": "Self-isolate immediately and get tested. Monitor oxygen levels if possible. Seek emergency care if experiencing severe breathing difficulty. Follow local health guidelines.",
+      "severity": "high"
+    },
+    {
+      "name": "Allergic Rhinitis",
+      "symptoms": ["sneezing", "runny nose", "itchy eyes", "nasal congestion", "watery eyes", "itchy throat"],
+      "advice": "Identify and avoid triggers. Use air purifiers. Consider antihistamines. Keep windows closed during high pollen count.",
+      "severity": "low"
+    },
+    {
+      "name": "Gastroenteritis",
+      "symptoms": ["nausea", "vomiting", "diarrhea", "stomach cramps", "mild fever", "headache", "dehydration"],
+      "advice": "Stay hydrated with clear fluids. Try the BRAT diet (Bananas, Rice, Applesauce, Toast). Avoid dairy and fatty foods. Seek care if severe dehydration occurs.",
+      "severity": "medium"
+    },
+    {
+      "name": "Bronchitis",
+      "symptoms": ["persistent cough", "mucus production", "wheezing", "chest discomfort", "fatigue", "mild fever", "shortness of breath"],
+      "advice": "Rest and stay hydrated. Use a humidifier. Avoid smoking and secondhand smoke. Seek medical attention if symptoms persist over 3 weeks.",
+      "severity": "medium"
+    },
+    {
+      "name": "Hypertension",
+      "symptoms": ["headache", "shortness of breath", "nosebleeds", "visual changes", "chest pain", "dizziness"],
+      "advice": "Monitor blood pressure regularly. Reduce salt intake. Exercise regularly. Take prescribed medications. Manage stress. Seek immediate care for severe symptoms.",
+      "severity": "high"
+    },
+    {
+      "name": "Anxiety Attack",
+      "symptoms": ["rapid heartbeat", "sweating", "trembling", "shortness of breath", "chest pain", "dizziness", "fear of losing control"],
+      "advice": "Practice deep breathing exercises. Find a quiet place. Use grounding techniques. Consider professional help for recurring attacks. Maintain regular sleep schedule.",
+      "severity": "medium"
+    },
+    {
+      "name": "Food Poisoning",
+      "symptoms": ["nausea", "vomiting", "diarrhea", "stomach cramps", "fever", "weakness", "dehydration", "headache"],
+      "advice": "Stay hydrated with clear fluids. Rest your stomach for a few hours. Slowly introduce bland foods. Seek medical attention if symptoms are severe or persist.",
+      "severity": "medium"
+    }
+  ]
+}
